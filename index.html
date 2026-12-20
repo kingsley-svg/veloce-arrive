@@ -17,19 +17,18 @@
 </header>
 
 <main>
-<section class="hero" aria-label="VELOCE luxury SUV reveal">
+<section class="hero" aria-label="VELOCE luxury SUV">
   <div class="hero-copy">
     <p class="eyebrow">VELOCE &nbsp;·&nbsp; THE NEW LUXURY SUV</p>
     <h1>ARRIVE LIKE<br>YOU MEAN IT</h1>
-    <p class="sub">Born from liquid black. Built to be looked at.</p>
+    <p class="sub">Black luxury SUV. Red interior. Built to be looked at.</p>
     <div class="hero-actions">
       <a class="btn" href="#models">VIEW THE RANGE</a>
-      <button class="btn ghost" id="replay" type="button">↻ &nbsp;REPLAY</button>
     </div>
   </div>
 
   <div class="stage" id="stage">
-    <svg id="scene" viewBox="0 0 1200 720" role="img" aria-label="Black liquid forms a hand, lifts the VELOCE emblem, and assembles into a black luxury SUV with red seats">
+    <svg id="scene" viewBox="0 0 1200 720" role="img" aria-label="Black VELOCE luxury SUV with red seats and chrome V emblem in a white studio">
       <defs>
         <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".72" stop-color="#f2f1ee"/><stop offset="1" stop-color="#e3e1dc"/></linearGradient>
         <radialGradient id="liquid" cx=".38" cy=".3" r=".9"><stop offset="0" stop-color="#5a5d61"/><stop offset=".28" stop-color="#17181a"/><stop offset=".72" stop-color="#030304"/><stop offset="1" stop-color="#000"/></radialGradient>
@@ -46,67 +45,8 @@
 
       <rect width="1200" height="720" fill="url(#floor)"/>
       <ellipse cx="610" cy="590" rx="430" ry="54" fill="#000" opacity=".16" filter="url(#soft)"/>
-      <ellipse id="ripple1" cx="600" cy="562" rx="300" ry="34" fill="none" stroke="#111" stroke-width="2" opacity="0"/>
-      <ellipse id="ripple2" cx="600" cy="562" rx="210" ry="24" fill="none" stroke="#111" stroke-width="2" opacity="0"/>
-
-      <!-- liquid puddle -->
-      <g id="puddle">
-        <path d="M205 560 C300 515 455 528 600 528 C760 528 925 520 995 552 C1040 574 985 600 850 608 C680 618 420 618 292 602 C190 590 150 582 205 560Z" fill="url(#liquid)"/>
-        <path d="M300 552 C430 532 700 532 880 548" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".38" filter="url(#soft2)"/>
-        <ellipse cx="430" cy="558" rx="90" ry="9" fill="#fff" opacity=".20" filter="url(#soft2)"/>
-        <circle cx="230" cy="585" r="10" fill="#050506"/><circle cx="1010" cy="580" r="8" fill="#050506"/><circle cx="950" cy="602" r="5" fill="#050506"/>
-      </g>
-
-      <!-- spikes -->
-      <g id="spikes" fill="#050506"></g>
-      <g id="droplets" fill="#0a0a0b"></g>
-
-      <!-- liquid hand -->
-      <g id="hand" opacity="0">
-        <path d="M430 575 C445 500 470 445 505 405 C535 372 575 360 610 375 L660 398 C690 412 700 438 686 458 C672 478 640 478 612 462 L585 447 C600 478 598 510 578 528 C555 548 520 540 505 512 C492 488 500 455 522 432 C490 462 468 515 462 575 Z" fill="url(#liquid)"/>
-        <!-- fingers -->
-        <g fill="url(#liquid)">
-          <path d="M600 382 C640 350 690 338 722 352 C742 361 738 386 714 392 C680 400 640 398 612 402Z"/>
-          <path d="M618 410 C665 392 720 392 748 410 C764 421 754 443 728 443 C690 443 650 432 624 428Z"/>
-          <path d="M612 442 C652 438 700 448 720 468 C732 481 720 500 696 496 C664 491 632 474 614 460Z"/>
-          <path d="M560 380 C585 340 625 318 655 326 C676 332 672 358 646 366 C618 375 588 382 568 394Z"/>
-        </g>
-        <path d="M485 520 C505 455 540 405 585 382" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".34" filter="url(#soft2)"/>
-        <path d="M625 368 C660 348 695 344 718 354" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".4" filter="url(#soft2)"/>
-        <ellipse cx="545" cy="430" rx="34" ry="13" fill="#fff" opacity=".22" transform="rotate(-38 545 430)" filter="url(#soft2)"/>
-      </g>
-
-      <!-- emblem -->
-      <g id="emblem">
-        <circle cx="0" cy="0" r="62" fill="#0b0c0d"/>
-        <circle cx="0" cy="0" r="62" fill="none" stroke="url(#chrome)" stroke-width="10"/>
-        <circle cx="0" cy="0" r="47" fill="none" stroke="url(#chrome)" stroke-width="3" opacity=".9"/>
-        <path d="M-30 -30 L0 36 L30 -30 L16 -30 L0 8 L-16 -30Z" fill="url(#chrome)"/>
-        <path d="M-42 -34 A54 54 0 0 1 28 -46" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".75"/>
-      </g>
-
-      <!-- chassis -->
-      <g id="chassis" opacity="0">
-        <g stroke="#22252a" stroke-width="13" stroke-linecap="round"><path d="M300 500 H920"/><path d="M360 500 L470 420"/><path d="M850 500 L760 420"/><path d="M470 420 H760"/></g>
-        <g id="radiator">
-          <rect x="392" y="300" width="300" height="190" rx="14" fill="#c9ced2" stroke="#33373d" stroke-width="8"/>
-          <g stroke="#7d848c" stroke-width="3"><path d="M420 310 V480M455 310 V480M490 310 V480M525 310 V480M560 310 V480M595 310 V480M630 310 V480M665 310 V480"/><path d="M402 345 H682M402 385 H682M402 425 H682M402 460 H682"/></g>
-          <circle cx="542" cy="395" r="48" fill="#101214" stroke="url(#chrome)" stroke-width="8"/>
-          <path d="M520 372 L542 420 L564 372 L552 372 L542 398 L532 372Z" fill="url(#chrome)"/>
-        </g>
-        <g id="engine">
-          <rect x="720" y="340" width="150" height="105" rx="12" fill="#2a2d31" stroke="#0c0d0e" stroke-width="6"/>
-          <rect x="745" y="312" width="100" height="38" rx="10" fill="#43474d"/>
-          <g stroke="#9aa1a8" stroke-width="6"><path d="M745 375 H845M745 405 H845"/></g>
-          <path d="M700 360 C650 330 610 330 575 355" fill="none" stroke="#17191c" stroke-width="16" stroke-linecap="round"/>
-        </g>
-        <g stroke="#111" stroke-width="7" fill="none"><path d="M350 500 l22-34 22 34 22-34 22 34"/><path d="M790 500 l22-34 22 34 22-34 22 34"/></g>
-        <g fill="none" stroke="#1b1d20" stroke-width="16"><circle cx="406" cy="508" r="72"/><circle cx="752" cy="508" r="72"/></g>
-        <g stroke="#555b62" stroke-width="7"><path d="M406 442 V574M340 508 H472M752 442 V574M686 508 H818"/></g>
-      </g>
-
       <!-- final SUV -->
-      <g id="suv" opacity="0">
+      <g id="suv">
         <ellipse cx="605" cy="578" rx="390" ry="36" fill="#000" opacity=".28" filter="url(#soft)"/>
         <!-- side body -->
         <path id="bodySide" d="M392 238 L455 218 L820 218 L895 252 L930 348 L946 470 L900 492 L838 492 A86 86 0 0 0 666 492 L492 492 A86 86 0 0 0 320 492 L350 492 L360 340Z" fill="url(#paintSide)"/>
@@ -156,16 +96,11 @@
         </g>
         <!-- wet shine -->
         <g clip-path="url(#bodyClip)">
-          <rect id="shine" x="-260" y="180" width="180" height="380" fill="#fff" opacity=".22" transform="skewX(-18)"/>
           <path d="M300 350 C500 318 760 322 930 352" fill="none" stroke="#fff" stroke-width="6" opacity=".28" filter="url(#soft2)"/>
           <g fill="#fff" opacity=".5"><circle cx="540" cy="360" r="3"/><circle cx="620" cy="410" r="2.5"/><circle cx="720" cy="355" r="3"/><circle cx="845" cy="420" r="2.5"/><circle cx="420" cy="430" r="2.5"/><circle cx="900" cy="365" r="3"/></g>
         </g>
       </g>
     </svg>
-    <div class="stage-ui">
-      <span id="stageLabel">LIQUID BLACK</span>
-      <span class="dots" id="dots" aria-hidden="true"></span>
-    </div>
   </div>
 </section>
 
